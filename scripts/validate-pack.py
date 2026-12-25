@@ -52,6 +52,9 @@ yungu_success = json.loads((EVIDENCE / "yungu-success.json").read_text(encoding=
 yungu_failure = json.loads((EVIDENCE / "yungu-failure.json").read_text(encoding="utf-8"))
 check(yungu_success["status"] == "success" and yungu_success["read_only"], "yungu: fixture success is read-only")
 check(yungu_failure["status"] == "failed" and yungu_failure["error"]["code"] == "SOURCE_UNAVAILABLE", "yungu: failure is explicit")
+yungu_real = json.loads((EVIDENCE / "yungu-real-success.json").read_text(encoding="utf-8"))
+check(yungu_real["status"] == "success" and yungu_real["read_only"] and yungu_real["record_count"] == len(yungu_real["records"]) == 4, "yungu: four real deidentified records collected read-only")
+check(all(not any(key in record for key in ("account", "name", "cookie", "ticket", "password")) for record in yungu_real["records"]), "yungu: real records exclude account and credential fields")
 
 scheduled = json.loads((EVIDENCE / "scheduled/summary.json").read_text(encoding="utf-8"))
 check(scheduled["total"] == 3, "scheduler: three automatic runs")
@@ -61,7 +64,7 @@ check(all(run["scheduled_for"] and run["started_at"] and run["finished_at"] for 
 absolute_path_hits = []
 for directory in ("study_skills", "skills", "docs", "examples", "evidence", "scripts", "tests"):
     for path in (ROOT / directory).rglob("*"):
-        if path.is_file() and path.resolve() != Path(__file__).resolve() and path.suffix in {".py", ".md", ".json", ".txt", ".sh", ".toml"}:
+        if path.is_file() and path.resolve() != Path(__file__).resolve() and path.suffix in {".py", ".md", ".json", ".txt", ".sh", ".toml", ".js"}:
             if "/Users/" in path.read_text(encoding="utf-8"):
                 absolute_path_hits.append(str(path.relative_to(ROOT)))
 check(not absolute_path_hits, "privacy: no local user paths in repository text")

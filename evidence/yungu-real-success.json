@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "mode": "authenticated_web_dom",
+  "read_only": true,
+  "collected_at": "2026-12-25T13:12:55+08:00",
+  "source": "Yungu Classroom (own account, task.yungu.org)",
+  "data_class": "deidentified_real_collection",
+  "collection_method": "read-only DOM extraction of task cards; no submission or modification",
+  "date_precision": "MM-DD and MM-DD HH:mm exactly as displayed by the page",
+  "privacy_exclusions": [
+    "account name",
+    "login ticket",
+    "cookies",
+    "credentials",
+    "profile information"
+  ],
+  "record_count": 4,
+  "records": [
+    {
+      "title": "CL-SE HW25 Checkpoint A: Semester Attention Record",
+      "course": "大学软件工程 I",
+      "estimated": "预计60分钟",
+      "assigned": "12-25",
+      "deadline": "12-25 13:45",
+      "urgency": "即将截止",
+      "status": "未交"
+    },
+    {
+      "title": "Portfolio 3",
+      "course": "荣誉全球理解研究：历史、地理与社会 I",
+      "estimated": "预计1分钟",
+      "assigned": "12-24",
+      "deadline": "12-31 17:00",
+      "urgency": "",
+      "status": "未交"
+    },
+    {
+      "title": "Task 5 洞察到创意：从“借鉴”他人理解形式如何服务观点",
+      "course": "设计 I",
+      "estimated": "预计40分钟",
+      "assigned": "11-06",
+      "deadline": "11-20 22:00",
+      "urgency": "已逾期（页面分组）",
+      "status": "未交"
+    },
+    {
+      "title": "Task 2:《城市发展与人文摄影》PA发布：第一印象",
+      "course": "设计 I",
+      "estimated": "预计40分钟",
+      "assigned": "09-24",
+      "deadline": "10-07 22:00",
+      "urgency": "已逾期（页面分组）",
+      "status": "未交"
+    }
+  ]
+}

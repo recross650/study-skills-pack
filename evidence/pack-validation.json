@@ -1,7 +1,7 @@
 {
-  "validated_at": "2026-12-25T12:58:26+08:00",
+  "validated_at": "2026-12-25T13:15:36+08:00",
   "status": "passed",
-  "checks_passed": 29,
+  "checks_passed": 31,
   "checks": [
     "gbrain-ingestion: six required sections",
     "learner-profile: six required sections",
@@ -28,6 +28,8 @@
     "profile: correction actor retained",
     "yungu: fixture success is read-only",
     "yungu: failure is explicit",
+    "yungu: four real deidentified records collected read-only",
+    "yungu: real records exclude account and credential fields",
     "scheduler: three automatic runs",
     "scheduler: all runs automatically completed",
     "scheduler: scheduled, start and finish times retained",

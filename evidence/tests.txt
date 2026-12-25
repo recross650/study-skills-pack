@@ -7,6 +7,6 @@ test_http_requires_https_and_does_not_send_request_without_it (test_all.YunguTes
 test_success_and_failure_are_structured_and_read_only (test_all.YunguTests.test_success_and_failure_are_structured_and_read_only) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.005s
+Ran 7 tests in 0.004s
 
 OK
