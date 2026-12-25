@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "index_version": "before",
+  "privacy": "de-identified summaries only; raw chat text is not stored",
+  "to_do": [
+    {
+      "id": "23cb310b1b2c8e13",
+      "date": "2026-12-14",
+      "source": "软件工程群，老师消息",
+      "summary": "提交检查点 B 仓库链接",
+      "reason": "包含明确行动要求，需按期处理",
+      "deadline": "12月18日23:00"
+    },
+    {
+      "id": "7c2933b943943cc8",
+      "date": "2026-12-16",
+      "source": "班级群，课程助理消息",
+      "summary": "学习技能讲座开放自愿报名",
+      "reason": "包含明确行动要求"
+    }
+  ],
+  "take_note": [
+    {
+      "id": "6baf4d8de2dcca0a",
+      "date": "2026-12-16",
+      "source": "数学群，老师消息",
+      "summary": "可任选拓展题练习",
+      "reason": "可选或有参考价值，但不要求行动"
+    }
+  ],
+  "remember": [
+    {
+      "id": "eec958040022f8b8",
+      "date": "2026-12-15",
+      "source": "物理群，老师消息",
+      "summary": "每份物理答案都要写单位",
+      "reason": "包含跨周仍有效的学习规则或方法"
+    },
+    {
+      "id": "45b4925b475dc9a1",
+      "date": "2026-12-17",
+      "source": "软件工程群，老师消息",
+      "summary": "保留需求、设计与测试的追踪关系",
+      "reason": "包含跨周仍有效的学习规则或方法"
+    }
+  ],
+  "stats": {
+    "input_messages": 6,
+    "duplicates_skipped": 0,
+    "ignored": 1,
+    "saved_items": 5
+  }
+}

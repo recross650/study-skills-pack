@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "skills": {
+    "测试设计": {
+      "status": "初步掌握",
+      "confidence": 0.55,
+      "uncertainty": "仅基于 1 条去标识化证据，需由学习者复核",
+      "evidence": [
+        {
+          "id": "synthetic-evidence-01",
+          "date": "2026-12-21",
+          "skill": "测试设计",
+          "demonstrated": true,
+          "evidence": "虚构作业中覆盖了正常输入和边界输入"
+        }
+      ],
+      "updated": "2026-12-21"
+    }
+  },
+  "corrections": [],
+  "review_queue": [
+    "测试设计"
+  ]
+}

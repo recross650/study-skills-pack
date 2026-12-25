@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-25T12:32:50+08:00",
+  "mode": "one_time_verification_with_absolute_timestamps",
+  "data_class": "synthetic_only",
+  "evidence_dir": "<repo>/evidence/scheduled",
+  "jobs": [
+    {
+      "id": "scheduled-yungu",
+      "action": "yungu_collect",
+      "scheduled_for": "2026-12-25T12:33:35+08:00",
+      "args": {
+        "fixture": "<repo>/examples/yungu-records.json",
+        "output": "<repo>/evidence/scheduled/yungu-output.json"
+      }
+    },
+    {
+      "id": "scheduled-attention",
+      "action": "attention_digest",
+      "scheduled_for": "2026-12-25T12:34:05+08:00",
+      "args": {
+        "input": "<repo>/examples/attention-messages.json",
+        "output": "<repo>/evidence/scheduled/attention-output.json"
+      }
+    },
+    {
+      "id": "scheduled-gbrain",
+      "action": "gbrain_update",
+      "scheduled_for": "2026-12-25T12:34:35+08:00",
+      "args": {
+        "attention": "<repo>/evidence/scheduled/attention-output.json",
+        "store": "<repo>/evidence/scheduled/gbrain-store",
+        "output": "<repo>/evidence/scheduled/gbrain-output.json"
+      }
+    }
+  ]
+}

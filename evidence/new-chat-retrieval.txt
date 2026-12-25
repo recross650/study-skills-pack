@@ -1,0 +1,9 @@
+[
+  {
+    "fingerprint": "eec958040022f8b8",
+    "path": "notes/2026-12-15-remember-note-eec95804.md",
+    "date": "2026-12-15",
+    "source": "物理群，老师消息",
+    "summary": "每份物理答案都要写单位"
+  }
+]

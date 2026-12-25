@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "mode": "fixture",
+  "read_only": true,
+  "collected_at": "2026-12-25T12:33:35+08:00",
+  "source": "Yungu Classroom (synthetic fixture)",
+  "records": [
+    {
+      "id": "synthetic-course-01",
+      "course": "示例软件工程课程",
+      "type": "homework",
+      "title": "虚构的测试设计练习",
+      "due": "2026-12-28T18:00:00+08:00",
+      "status": "not_submitted"
+    },
+    {
+      "id": "synthetic-course-02",
+      "course": "示例数学课程",
+      "type": "course_notice",
+      "title": "虚构的复习资料更新",
+      "published": "2026-12-20",
+      "status": "available"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "mode": "fixture",
+  "read_only": true,
+  "collected_at": "2026-12-25T12:31:57+08:00",
+  "error": {
+    "code": "SOURCE_UNAVAILABLE",
+    "message": "无法读取课程来源；未提交或修改任何数据，请检查来源后重试。"
+  },
+  "records": []
+}

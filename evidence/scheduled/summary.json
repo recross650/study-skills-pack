@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "job_id": "scheduled-yungu",
+      "action": "yungu_collect",
+      "trigger": "local_scheduler_automatic",
+      "scheduled_for": "2026-12-25T12:33:35+08:00",
+      "started_at": "2026-12-25T12:33:35+08:00",
+      "data_class": "synthetic_only",
+      "finished_at": "2026-12-25T12:33:35+08:00",
+      "scheduler_status": "completed",
+      "action_status": "success",
+      "output": "<repo>/evidence/scheduled/yungu-output.json"
+    },
+    {
+      "job_id": "scheduled-attention",
+      "action": "attention_digest",
+      "trigger": "local_scheduler_automatic",
+      "scheduled_for": "2026-12-25T12:34:05+08:00",
+      "started_at": "2026-12-25T12:34:05+08:00",
+      "data_class": "synthetic_only",
+      "finished_at": "2026-12-25T12:34:05+08:00",
+      "scheduler_status": "completed",
+      "action_status": "success",
+      "saved_items": 5,
+      "output": "<repo>/evidence/scheduled/attention-output.json"
+    },
+    {
+      "job_id": "scheduled-gbrain",
+      "action": "gbrain_update",
+      "trigger": "local_scheduler_automatic",
+      "scheduled_for": "2026-12-25T12:34:35+08:00",
+      "started_at": "2026-12-25T12:34:35+08:00",
+      "data_class": "synthetic_only",
+      "finished_at": "2026-12-25T12:34:35+08:00",
+      "scheduler_status": "completed",
+      "action_status": "success",
+      "created_notes": 2,
+      "duplicates_skipped": 0,
+      "output": "<repo>/evidence/scheduled/gbrain-output.json"
+    }
+  ],
+  "total": 3
+}

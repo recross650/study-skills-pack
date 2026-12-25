@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-25T12:31:57+08:00",
+  "data_class": "synthetic_only",
+  "before_optional_signup_list": "学习技能讲座开放自愿报名",
+  "after_optional_signup_list": "take_note",
+  "repeat_total_items": 5,
+  "repeat_duplicates_skipped": 5,
+  "new_process_retrieval_matches": 1,
+  "new_process_retrieval_source": "物理群，老师消息",
+  "tests": "7 passed"
+}

@@ -1,0 +1,14 @@
+{
+  "job_id": "scheduled-gbrain",
+  "action": "gbrain_update",
+  "trigger": "local_scheduler_automatic",
+  "scheduled_for": "2026-12-25T12:34:35+08:00",
+  "started_at": "2026-12-25T12:34:35+08:00",
+  "data_class": "synthetic_only",
+  "finished_at": "2026-12-25T12:34:35+08:00",
+  "scheduler_status": "completed",
+  "action_status": "success",
+  "created_notes": 2,
+  "duplicates_skipped": 0,
+  "output": "<repo>/evidence/scheduled/gbrain-output.json"
+}

@@ -1,0 +1,8 @@
+{
+  "created": [],
+  "duplicates_skipped": [
+    "eec958040022f8b8",
+    "45b4925b475dc9a1"
+  ],
+  "total_notes": 2
+}
