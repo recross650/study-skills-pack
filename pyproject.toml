@@ -1,0 +1,9 @@
+[project]
+name = "study-skills-pack"
+version = "1.0.0"
+description = "Privacy-conscious study-system skills with synthetic test data"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+# Credentials and real personal data must never enter this repository.
+.env
+.env.*
+*.pem
+*.key
+*cookies*
+*token*
+secrets/
+real-data/
+real-profiles/
+raw-chats/
+
+# Local runtime state (de-identified evidence is committed explicitly).
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+workspace/gbrain-store/
+workspace/runtime/
