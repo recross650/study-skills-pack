@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "test_type": "real GBrain recall in a new Kimi Work conversation",
+  "new_conversation_started_at": "2026-12-25T13:28:00+08:00",
+  "completed_at": "2026-12-25T13:36:00+08:00",
+  "question": "请从你的长期记忆中查找：学习技能包在 2026 年 12 月 25 日完成了什么云谷操作？请说明来源。不要让我粘贴任何笔记。",
+  "pasted_content": false,
+  "note_content_provided": false,
+  "configuration_followup": "Only the local GBrain and Bun command paths and the recall query were supplied; no note, answer, old-chat content, or repository evidence was supplied.",
+  "recall_query": "recall study-skills-pack --grep \"只读采集\" --json",
+  "final_answer_basis": "actual GBrain recall output only",
+  "old_chat_or_repository_evidence_used_for_final_answer": false,
+  "result_ids": [68, 69],
+  "result_visibilities": ["private", "world"],
+  "world_fact_id": 69,
+  "remember": "2026-12-25 已通过 task.yungu.org 完成一次只读采集，保存 4 项脱敏任务记录。",
+  "source": "task.yungu.org 学生任务页，只读 DOM 采集，2026-12-25；evidence/yungu-real-success.json",
+  "answer_summary": "GBrain recall returned two copies of the Remember item and named its source. The new conversation explicitly stated that its final answer used only the real GBrain return.",
+  "screenshot": "images/gbrain-new-chat-real.png",
+  "screenshot_privacy": "Cropped to the final answer; navigation, account area, local paths, unrelated tasks, and the unsubmitted draft are excluded.",
+  "initial_attempts": [
+    "The first answer used an old conversation and a repository evidence file, so it was not accepted as a GBrain test.",
+    "The second attempt accurately reported that GBrain was not on the default PATH. Supplying command paths was configuration, not pasted note content."
+  ],
+  "remaining_boundaries": [
+    "The study-skills-pack project page was not created; its write request remained pending in the old host write queue.",
+    "Removal of the private duplicate (fact 68) remained pending in the old host write queue and was not forced or reported as deleted.",
+    "DingTalk processing was skipped at the owner's explicit request."
+  ]
+}

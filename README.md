@@ -4,7 +4,7 @@
 
 公开远端：[github.com/recross650/study-skills-pack](https://github.com/recross650/study-skills-pack)。2026 年 12 月 25 日按仓库所有者要求改为公开，教师可直接访问；原检查点要求私有仓库，此处是有意调整。严禁上传真实聊天、画像或凭据。
 
-> **完成状态：** 四项必需技能、自动化测试、检查点 A 的 15 周不完整记录，以及三项真实自动触发的样例任务均已完成。2026 年 12 月 25 日已通过 task.yungu.org 完成本人账号的真实只读采集，保存 4 项脱敏任务记录。真实钉钉 15 周处理、三周人工核对和真实 GBrain 新对话测试仍需相应数据与授权，不能用虚构样例替代。
+> **完成状态：** 四项必需技能、自动化测试、检查点 A 的 15 周不完整记录，以及三项真实自动触发的样例任务均已完成。2026 年 12 月 25 日已通过 task.yungu.org 完成本人账号的真实只读采集，保存 4 项脱敏任务记录；真实 GBrain 新对话也已通过 recall 找到 Remember 及来源，未粘贴笔记。钉钉 15 周处理按所有者要求跳过，三周人工核对未完成。GBrain 项目页未创建，私有重复项清理请求仍待处理。
 
 ## 1. 环境与安装
 
@@ -68,12 +68,14 @@ scripts/run-evidence.sh
 - `evidence/attention-repeat.txt`：同周重复运行，5 条重复全部跳过。
 - `evidence/gbrain-first.txt` 与 `gbrain-repeat.txt`：首次 2 条，重复新增 0 条。
 - `evidence/new-chat-retrieval.txt`：新进程只输入“单位”，返回笔记及来源。
+- `evidence/gbrain-real-new-chat.json`：真实 GBrain 新对话测试，recall 返回 Remember、来源及可见性，未粘贴笔记。
+- `evidence/images/gbrain-new-chat-real.png`：真实新对话最终回答的裁剪界面截图，不含侧栏、账号区域或本地路径。
 - `evidence/profile-before-correction.json` 与 `profile-after-correction.json`：证据更新和人工纠正。
 - `evidence/yungu-success.json` 与 `yungu-failure.json`：虚构数据的只读成功与失败处理。
 - `evidence/yungu-real-success.json`：本人 task.yungu.org 账号的真实只读 DOM 采集，4 项任务，无姓名、票据或凭据。
 - `evidence/tests.txt`：7 项自动化测试通过。
 
-`evidence/verification-summary.json` 汇总关键结果；`evidence/README.md` 说明证据边界。
+`evidence/verification-summary.json` 汇总关键结果；`evidence/README.md` 说明证据边界。真实 GBrain 首次默认 PATH 查找失败，仅补充命令路径与查询词后完成 recall；首次使用旧会话的回答不计为通过。返回 ID 68（`private`）与 69（`world`），项目页未创建，私有重复项移除请求仍待处理。
 
 ## 5. 定时任务
 

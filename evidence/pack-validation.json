@@ -1,7 +1,7 @@
 {
-  "validated_at": "2026-12-25T13:15:36+08:00",
+  "validated_at": "2026-12-25T13:40:40+08:00",
   "status": "passed",
-  "checks_passed": 31,
+  "checks_passed": 36,
   "checks": [
     "gbrain-ingestion: six required sections",
     "learner-profile: six required sections",
@@ -23,6 +23,11 @@
     "attention: repeat run skips all five duplicates",
     "gbrain: repeat ingestion creates no duplicates",
     "gbrain: independent retrieval returns source",
+    "gbrain: real new-conversation test passed with timestamps",
+    "gbrain: real recall did not require pasted notes",
+    "gbrain: real recall retains fact IDs and visibility",
+    "gbrain: real recall names source and excludes old-chat evidence",
+    "gbrain: cropped real new-conversation screenshot exists",
     "profile: evidence updates status",
     "profile: learner correction overrides status",
     "profile: correction actor retained",
